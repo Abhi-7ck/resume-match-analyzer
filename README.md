@@ -52,13 +52,13 @@ resume-match-analyzer/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Abhi-7ck/smacznego.git
+git clone https://github.com/Abhi-7ck/resume-match-analyzer.git
 ```
 
 ### 2. Navigate to the project directory
 
 ```bash
-cd smacznego
+cd resume-match-analyzer
 ```
 
 ### 3. Create a virtual environment
